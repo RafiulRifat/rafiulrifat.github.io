@@ -1,670 +1,322 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Md. Rafiul Siddique | Portfolio</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="resources/css/main.css">
-</head>
-
-<body>
-  <canvas id="canvas"></canvas>
-  <!-- Header & Navigation -->
-  <header>
-    <div class="container">
-      <nav>
-        <a href="#" class="logo">Md. Rafiul Siddique</a>
-        <ul class="nav-links">
-          <li><a href="#home" class="nav-link">Home</a></li>
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#skills" class="nav-link">Skills</a></li>
-          <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#achievements" class="nav-link">Achievements</a></li>
-          <li><a href="#education" class="nav-link">Education</a></li>
-          <li><a href="#connect" class="nav-link">Connect</a></li>
-        </ul>
-        <div class="mobile-menu">
-          <i class="fas fa-bars"></i>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rafiul Siddique — Android &amp; Web Developer</title>
+    <meta
+      name="description"
+      content="Rafiul Siddique, Android and web developer in Dhaka. Explore mobile messaging, booking, recycling and real estate projects with demos and source code."
+    />
+    <meta property="og:title" content="Rafiul Siddique — Android &amp; Web Developer" />
+    <link rel="canonical" href="https://rafiulrifat.github.io/" />
+    <meta property="og:image" content="https://rafiulrifat.github.io/studio/share.jpg" />
+    <meta property="og:image:alt" content="Rafiul Siddique - Android and web developer in Dhaka" />
+    <meta property="og:url" content="https://rafiulrifat.github.io/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#090f1b" />
+    <link rel="icon" href="studio/mark.svg" />
+    <link rel="preload" href="studio/spacegrotesk.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="studio/site.css" />
+    <script defer src="studio/site.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#projects">Skip to work</a>
+    <header id="home">
+      <div class="sky" aria-hidden="true"><div></div></div>
+      <nav class="wrap" aria-label="Main">
+        <a href="#home" class="brand"
+          ><img width="38" height="36" src="studio/mark.svg" alt="" />Rafiul<span>.</span></a
+        >
+        <div id="menu">
+          <a href="#projects">Work</a><a href="#about">About</a><a href="#experience">Experience</a
+          ><a href="#connect">Contact</a>
         </div>
+        <a class="resume" href="studio/Rafiul-Siddique-Resume.pdf">Résumé <span>↗</span></a>
+        <button class="hamb" hidden aria-expanded="false" aria-controls="menu">Menu</button>
       </nav>
-    </div>
-  </header>
-
-  <!-- Hero Section -->
-  <section class="hero" id="home">
-    <div class="container">
-      <div class="hero-content">
-        <div class="hero-text">
-          <h1>Hi, I'm <span>Rafiul Siddique</span></h1>
-          <div class="typing">Waiting for magic...</div>
-          <p>I'm a Computer Science undergraduate at AUST with a passion for software development, competitive programming, and creative problem-solving.</p>
-          <div class="hero-buttons">
-
-            
-          <a href="resources/MD%20Rafiul%20Siddique.pdf" class="btn" download>Download CV</a>
-
-
-           <a href="#connect" class="btn btn-outline">Contact Me</a>
-          </div>
+      <div class="wrap hero">
+        <div class="status"><i></i>Available for work</div>
+        <h1>Rafiul <br />Siddique<span>.</span></h1>
+        <p>Android &amp; Web Developer</p>
+        <div class="intro">
+          I build apps for everyday life in Dhaka, Bangladesh, from group chats to doorstep
+          recycling.
         </div>
-        <div class="hero-image">
-          <img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" alt="Coding Animation">
+        <div class="buttons">
+          <a class="cta" href="#projects">View my work <span>↓</span></a
+          ><a class="gh" href="https://github.com/RafiulRifat"
+            ><svg aria-hidden="true" viewBox="0 0 24 24">
+              <path
+                fill="currentColor"
+                d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.3 1.8 1.3 1.1 1.8 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.3-3.2-.1-.3-.6-1.6.1-3.3 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 3 .1 3.3.8.8 1.3 1.9 1.3 3.2 0 4.7-2.8 5.7-5.5 6 .5.4.9 1.1.9 2.2v3.1c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"
+              /></svg
+            >GitHub ↗</a
+          >
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section class="section" id="about">
-    <div class="container">
-      <div class="section-title">
-        <h2>About <span>Me</span></h2>
+      <div class="scene wrap">
+        <button hidden id="toggle" aria-pressed="false" aria-label="Night skyline">
+          <span>☾</span> Night view
+        </button>
       </div>
-      <div class="about-content">
-        <div class="about-image">
-<img src="resources/rafiul.jpg" alt="Rafiul Siddique">
-
-
-
+    </header>
+    <main class="wrap">
+      <section id="projects">
+        <div class="eyebrow">01 / Work</div>
+        <div class="section-title">
+          <h2>Selected projects<span>.</span></h2>
+          <a href="https://github.com/RafiulRifat?tab=repositories">All repositories ↗</a>
         </div>
-        <div class="about-text">
-          <h3>Developer • Innovator • Contest Enthusiast</h3>
-         <p>I'm a Computer Science undergraduate at Ahsanullah University of Science and Technology (AUST), passionate about building useful tech and taking on challenges. Whether it's developing an app, solving algorithmic problems, or contributing to real-world projects, I enjoy learning and adapting quickly.</p> <p>I've worked on projects like a Hospital and Pharmacy Management System and QuickStay (a hotel booking platform), using tools and languages like Flutter, PHP, Java, MySQL, and APIs. These experiences have helped me grow not just as a developer, but also as a team player and project contributor.</p> <p>Currently, I’m working with 10 Minute School, where I contribute to educational content and tech-related initiatives. This role allows me to blend my technical expertise with creative problem-solving in a fast-paced environment.</p>
-          <p>I'm always excited about opportunities to learn, grow, and contribute to impactful projects, whether as part of a team or in a leadership role.</p>
-          <div class="about-info">
-            <div class="info-item">
-              <i class="fas fa-envelope"></i>
-              <span>rafiulsiddique301@gmail.com</span>
-            </div>
-            <div class="info-item">
-              <i class="fas fa-graduation-cap"></i>
-              <span>AUST (CSE Undergraduate)</span>
-            </div>
-            <div class="info-item">
-              <i class="fas fa-code-branch"></i>
-              <span>Working on Hospital & Pharmacy Management</span>
-            </div>
-            <div class="info-item">
-              <i class="fas fa-brain"></i>
-              <span>Learning App Development</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Skills Section -->
-  <section class="section skills" id="skills">
-    <div class="container">
-      <div class="section-title">
-        <h2>My <span>Skills</span></h2>
-      </div>
-      <div class="skills-container">
-        <div class="skill-category">
-          <h3><i class="fas fa-code"></i> Programming Languages</h3>
-          <div class="skills-list">
-            <span class="skill-tag">C++</span>
-            <span class="skill-tag">Python</span>
-            <span class="skill-tag">Java</span>
-            <span class="skill-tag">JavaScript</span>
-            <span class="skill-tag">C#</span>
-            <span class="skill-tag">C</span>
-            <span class="skill-tag">Dart</span>
-            <span class="skill-tag">PHP</span>
-          </div>
-        </div>
-        
-        <div class="skill-category">
-          <h3><i class="fas fa-laptop-code"></i> Web Development</h3>
-          <div class="skills-list">
-            <span class="skill-tag">HTML5</span>
-            <span class="skill-tag">CSS3</span>
-            <span class="skill-tag">Bootstrap</span>
-            <span class="skill-tag">JavaScript</span>
-            <span class="skill-tag">PHP</span>
-          </div>
-        </div>
-        
-        <div class="skill-category">
-          <h3><i class="fas fa-mobile-alt"></i> Mobile Development</h3>
-          <div class="skills-list">
-            <span class="skill-tag">Flutter</span>
-            <span class="skill-tag">Dart</span>
-            <span class="skill-tag">Android Studio</span>
-          </div>
-        </div>
-        
-        <div class="skill-category">
-          <h3><i class="fas fa-database"></i> Databases</h3>
-          <div class="skills-list">
-            <span class="skill-tag">MySQL</span>
-            <span class="skill-tag">Firebase</span>
-            <span class="skill-tag">Supabase</span>
-          </div>
-        </div>
-        
-        <div class="skill-category">
-          <h3><i class="fas fa-tools"></i> Tools & Platforms</h3>
-          <div class="skills-list">
-            <span class="skill-tag">Git</span>
-            <span class="skill-tag">GitHub</span>
-            <span class="skill-tag">VS Code</span>
-            <span class="skill-tag">Visual Studio</span>
-            <span class="skill-tag">Linux</span>
-            <span class="skill-tag">Docker</span>
-            <span class="skill-tag">Jupyter</span>
-            <span class="skill-tag">Anaconda</span>
-          </div>
-        </div>
-        
-        <div class="skill-category">
-          <h3><i class="fas fa-sitemap"></i> Frameworks & Libraries</h3>
-          <div class="skills-list">
-            <span class="skill-tag">.NET Core</span>
-            <span class="skill-tag">Flutter</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects Section -->
-  <section class="section" id="projects">
-    <div class="container">
-      <div class="section-title">
-        <h2>My <span>Projects</span></h2>
-      </div>
-      <div class="projects-container">
-        <!-- Hospital & Pharmacy management System-->
-        <div class="project-card">
-          <div class="project-image">
-            <img src="https://raw.githubusercontent.com/Learnathon-By-Geeky-Solutions/team-synergy/refs/heads/main/resources/logo.png" alt="SOHOJOGI Project">
-          </div>
-          <div class="project-info">
-          <h3>Hospital & Pharmacy Management System</h3>
-<p>An all-in-one platform for managing hospital and pharmacy operations, including patient records, appointment scheduling, medicine inventory, billing, and real-time updates.</p>
-
-            <div class="tech-used">
-             <span class="tech-badge">ASP.NET</span>
-<span class="tech-badge">C#</span>
-<span class="tech-badge">Entity Framework</span>
-<span class="tech-badge">SQL Server</span>
-<span class="tech-badge">Razor Pages</span> <!-- or MVC -->
-<span class="tech-badge">MVC</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/RafiulRifat/Hospital-Pharmacy-Management-System.git"><i class="fab fa-github"></i> View Code</a>
-              <a href="       "><i class="fas fa-play-circle"></i> Demo Video</a>
-            </div>
-          </div>
-        </div>
-
-<!-- QuickStay Project -->
-        <div class="project-card">
-          <div class="project-image">
-            <img src="https://raw.githubusercontent.com/AfnanRakib/AUST-CODE-REALM/main/images/logo%20with%20cover.png" alt="AUST CODE REALM">
-          </div>
-          <div class="project-info">
-            <h3>QuickStay Hotel booking
-</h3>
-            <p>An intuitive hotel management portal for seamless booking, room management, and customer experience.</p>
-            <div class="tech-used">
-<span class="tech-badge">Laravel</span>
-<span class="tech-badge">PHP</span>
-<span class="tech-badge">HTML</span>
-<span class="tech-badge">CSS</span>
-<span class="tech-badge">JavaScript</span>
-<span class="tech-badge">MySQL</span>
-<span class="tech-badge">MVC Framework</span>
-
-
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/RafiulRifat/QuickStay.git"><i class="fab fa-github"></i> View Code</a>
-              <a href="http://acr.rf.gd/"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Homyz-Estate-Corp Project -->
-        <div class="project-card">
-          <div class="project-image">
-            <img src="https://raw.githubusercontent.com/AfnanRakib/Bhromon/refs/heads/main/assets/Bhromon.png" alt="BHROMON Project">
-          </div>
-          <div class="project-info">
-            <h3>Homyz RealEstate Property</h3>
-            <p>Homyz – A web platform that helps short-term tourists find and book comfortable and affordable home stays..</p>
-            <div class="tech-used">
-              <span class="tech-badge">MongoDB</span>
-<span class="tech-badge">Express.js</span>
-<span class="tech-badge">React</span>
-<span class="tech-badge">Node.js</span>
-<span class="tech-badge">Google Maps API</span>
-<span class="tech-badge">TripAdvisor API</span>
-<span class="tech-badge">OpenAI GPT-4</span>
-
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/RafiulRifat/Hoymz-Estate-Corp.git"><i class="fab fa-github"></i> View Code</a>
-            </div>
-          </div>
-        </div>
-
-        <!--Kotha Barta Project -->
-        <div class="project-card">
-          <div class="project-image">
-            <img src="kotha-barta-preview.png" alt="Kotha Barta sign-in and Bengali chat illustration">
-          </div>
-          <div class="project-info">
+        <div class="grid">
+          <article class="project" id="kotha">
+            <a
+              class="preview"
+              href="https://kotha-barta-rafiul79.web.app/"
+              aria-label="Open Kotha Barta demo"
+              ><img
+                src="studio/kotha.jpg"
+                width="1280"
+                height="800"
+                loading="lazy"
+                alt="Kotha Barta home screen"
+            /></a>
+            <div class="meta">Messaging <span>/ 01</span></div>
             <h3>Kotha Barta</h3>
-            <p>Real-time direct and group messaging in Bangla and English, with voice notes and media sharing.</p>
-            <div class="tech-used">
-           <span class="tech-badge">Flutter</span>
-<span class="tech-badge">Dart</span>
-<span class="tech-badge">Firebase</span> <!-- If used for auth/database -->
-<span class="tech-badge">Firestore</span> <!-- If using Firebase Firestore -->
-<span class="tech-badge">Provider</span> <!-- or Bloc, Riverpod depending on your state mgmt -->
-<span class="tech-badge">Firebase Hosting</span>
-<span class="tech-badge">Real-time Chat</span>
-
+            <p>
+              Direct and group messaging in Bangla and English. Try the local practice chat without
+              an account.
+            </p>
+            <div class="tech">Flutter · Dart · Firebase</div>
+            <div class="links">
+              <a href="https://kotha-barta-rafiul79.web.app/">Live chat ↗</a
+              ><a href="https://kotha-barta-rafiul79.web.app/demo/">Practice chat ↗</a
+              ><a href="https://github.com/RafiulRifat/Chatting-App">GitHub ↗</a>
             </div>
-            <div class="project-links">
-              <a href="https://kotha-barta-rafiul79.web.app/">Open live chat</a>
-              <a href="https://github.com/RafiulRifat/Chatting-App.git"><i class="fab fa-github"></i> View Code</a>
+            <details>
+              <summary>Engineering notes</summary>
+              <p>
+                I sort both user IDs before building the conversation key. If each person starts the
+                chat independently, they still end up in the same thread.
+              </p>
+              <a href="https://github.com/RafiulRifat/Chatting-App/blob/main/lib/models/thread.dart"
+                >Read the code ↗</a
+              >
+            </details>
+          </article>
+          <article class="project" id="quickstay">
+            <a
+              class="preview"
+              href="https://quickstay-bd.vercel.app/"
+              aria-label="Open QuickStay demo"
+              ><img
+                src="studio/quickstay.jpg"
+                width="1280"
+                height="800"
+                loading="lazy"
+                alt="QuickStay home screen"
+            /></a>
+            <div class="meta">Hospitality <span>/ 02</span></div>
+            <h3>QuickStay</h3>
+            <p>
+              Check rooms and cancel bookings at a fictional Dhaka hotel. Reservations and payments
+              are simulated.
+            </p>
+            <div class="tech">Laravel · PostgreSQL · PHPUnit</div>
+            <div class="links">
+              <a href="https://quickstay-bd.vercel.app/">Live demo ↗</a
+              ><a href="https://github.com/RafiulRifat/QuickStay/tree/codex/quickstay-bd"
+                >GitHub ↗</a
+              >
             </div>
+            <details>
+              <summary>Engineering notes</summary>
+              <p>
+                A room must be free on every night of a stay. The booking service checks the whole
+                date range and locks inventory at checkout. A unique room and date key keeps
+                concurrent requests from claiming the same night.
+              </p>
+              <a
+                href="https://github.com/RafiulRifat/QuickStay/blob/codex/quickstay-bd/app/Services/Stay.php"
+                >Read the code ↗</a
+              >
+            </details>
+          </article>
+          <article class="project" id="green">
+            <a
+              class="preview"
+              href="https://greencycle-bd.tryasp.net/"
+              aria-label="Open Green Cycle demo"
+              ><img
+                src="studio/green.jpg"
+                width="1280"
+                height="800"
+                loading="lazy"
+                alt="Green Cycle home screen"
+            /></a>
+            <div class="meta">Recycling <span>/ 03</span></div>
+            <h3>Green Cycle</h3>
+            <p>
+              Dhaka residents can estimate scrap value in taka, book a pickup and review the weight
+              recorded by the collector.
+            </p>
+            <div class="tech">C# · ASP.NET MVC · SQL Server</div>
+            <div class="links">
+              <a href="https://greencycle-bd.tryasp.net/">Live demo ↗</a
+              ><a
+                href="https://github.com/RafiulRifat/Green-Cycle---A-Community-Waste-Recycle-Platform"
+                >GitHub ↗</a
+              >
+            </div>
+            <details>
+              <summary>Engineering notes</summary>
+              <p>
+                Collectors need a pickup address only while handling an assigned job. I worked on
+                assignment logic and tested which details are visible to the resident, dispatcher
+                and collector at each stage. Payouts are simulated.
+              </p>
+              <a
+                href="https://github.com/RafiulRifat/Green-Cycle---A-Community-Waste-Recycle-Platform/blob/main/tests/ControllerSql.cs"
+                >Read the test ↗</a
+              >
+            </details>
+          </article>
+          <article class="project" id="hoymz">
+            <a
+              class="preview"
+              href="https://hoymz-estate-corp-black.vercel.app/"
+              aria-label="Open Hoymz Estate Corp demo"
+              ><img
+                src="studio/hoymz.jpg"
+                width="1280"
+                height="800"
+                loading="lazy"
+                alt="Hoymz Estate Corp home screen"
+            /></a>
+            <div class="meta">Real estate <span>/ 04</span></div>
+            <h3>Hoymz Estate Corp</h3>
+            <p>
+              A real estate app for buyers to search listings, save their favorite homes and
+              schedule property visits.
+            </p>
+            <div class="tech">React · Node.js · MongoDB</div>
+            <div class="links">
+              <a href="https://hoymz-estate-corp-black.vercel.app/">Live demo ↗</a
+              ><a href="https://github.com/RafiulRifat/Hoymz-Estate-Corp">GitHub ↗</a>
+            </div>
+            <details>
+              <summary>Engineering notes</summary>
+              <p>
+                I built the search interface in React and REST endpoints for saving properties and
+                arranging visits. Express handles the requests and Prisma connects the application
+                to MongoDB.
+              </p>
+            </details>
+          </article>
+        </div>
+        <details class="extra">
+          <summary>Earlier projects</summary>
+          <div class="links">
+            <a href="https://github.com/RafiulRifat/Hospital-Pharmacy-Management-System"
+              >Hospital &amp; Pharmacy Management ↗</a
+            ><a href="https://github.com/RafiulRifat/Irrevocable-Eternity"
+              >Irrevocable Eternity ↗</a
+            >
+          </div>
+        </details>
+      </section>
+      <section id="about">
+        <div class="bio">
+          <div>
+            <div class="eyebrow">02 / About</div>
+            <h2>Behind the code<span>.</span></h2>
+            <p>
+              I’m Md Rafiul Siddique, a computer science and engineering student at Ahsanullah
+              University of Science and Technology in Dhaka. I’m looking for Android and software
+              engineering roles.
+            </p>
+            <p>
+              What happens when two guests book the last room at once? Who can see a customer’s
+              address after a pickup? I built safeguards for both cases in QuickStay and Green
+              Cycle.
+            </p>
+            <div class="links">
+              <a href="https://www.linkedin.com/in/rafiul-siddique-1202803b3/">LinkedIn ↗</a
+              ><a href="studio/Rafiul-Siddique-Resume.pdf" download>Download résumé ↓</a>
+            </div>
+          </div>
+          <figure>
+            <img src="resources/rafiul.jpg" alt="Rafiul Siddique" loading="lazy" />
+            <figcaption>Dhaka, BD <time id="clock"></time></figcaption>
+          </figure>
+        </div>
+        <div id="skills">
+          <h3>Android</h3>
+          <p>Java, Kotlin, XML layouts, Android Studio, MVVM, SQLite</p>
+          <h3>Cross-platform &amp; web</h3>
+          <p>Flutter, Dart, React, Laravel, ASP.NET MVC, Node.js</p>
+          <h3>Data &amp; tools</h3>
+          <p>Firebase, PostgreSQL, SQL Server, MongoDB, Git, GitHub</p>
+        </div>
+      </section>
+      <section id="experience">
+        <div class="eyebrow">03 / Experience</div>
+        <h2>Work &amp; research<span>.</span></h2>
+        <div class="row">
+          <small>Oct 2025 – Oct 2026</small>
+          <div>
+            <h3>Assistant Programmer – IT</h3>
+            <b>Mandy Dental College &amp; Hospital · Project-based</b>
+            <p>
+              I developed and maintained Android features in Kotlin, managed application data,
+              investigated software defects and tested fixes.
+            </p>
           </div>
         </div>
-
-        <!-- IRREVOCABLE-ETERNITY Project -->
-        <div class="project-card">
-          <div class="project-image">
-            <img src="https://raw.githubusercontent.com/AfnanRakib/Irrevocable-Eternity/refs/heads/main/menu.png" alt="IRREVOCABLE-ETERNITY Project">
-          </div>
-          <div class="project-info">
-            <h3>IRREVOCABLE-ETERNITY</h3>
-            <p>2D dungeon-fighting game with multiple levels and challenging gameplay mechanics.</p>
-            <div class="tech-used">
-              <span class="tech-badge">C/C++</span>
-              <span class="tech-badge">OpenGL</span>
-              <span class="tech-badge">iGraphics</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/RafiulRifat/Chatting-App.git"><i class="fab fa-github"></i> View Code</a>
-            </div>
+        <div class="row">
+          <small>2023 – 2024</small>
+          <div>
+            <h3>Mathematics Instructor</h3>
+            <b>10 Minute School · Part-time</b>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Achievements Section -->
-  <section class="section achievements" id="achievements">
-    <div class="container">
-      <div class="section-title">
-        <h2>My <span>Achievements</span></h2>
-      </div>
-      
-      <div class="achievements-tabs">
-        <div class="tab-buttons">
-          <button class="tab-btn active" data-tab="programming">
-            <i class="fas fa-code"></i>
-            Programming Contests
-          </button>
-          <button class="tab-btn" data-tab="exhibitions">
-            <i class="fas fa-trophy"></i>
-            Software Exhibitions
-          </button>
-          <button class="tab-btn" data-tab="refactoring">
-            <i class="fas fa-code-branch"></i>
-            Code Refactoring
-          </button>
-          <button class="tab-btn" data-tab="academic">
-            <i class="fas fa-graduation-cap"></i>
-            Academic Excellence
-          </button>
+        <div class="row" id="education">
+          <small>Expected Dec 2026</small>
+          <div>
+            <h3>BSc in Computer Science &amp; Engineering</h3>
+            <b>Ahsanullah University of Science and Technology</b>
+            <p>
+              My thesis compares keyword search, semantic search and a combination of the two for
+              retrieving relevant Bangla passages in retrieval-augmented generation systems.
+            </p>
+          </div>
         </div>
-        
-        <div class="tab-content">
-          <!-- Programming Contests Tab -->
-          <div class="tab-pane active" id="programming">
-            <div class="achievements-container">
-              <div class="achievement-card">
-                <div class="achievement-badge">Top 100</div>
-                <div class="achievement-header">
-                  <div class="achievement-icon">
-                    <i class="fas fa-trophy"></i>
-                  </div>
-                  <div class="achievement-info">
-                    <h3>AUST Inter-University Programming Contest</h3>
-                    <p>Got well rank with team "0xCodeSuprema" among top programmers from universities nationwide</p>
-                    <span class="achievement-date">February 2025</span>
-                  </div>
-                </div>
-              </div>
-              
-              <div class="achievement-card medal gold">
-                <div class="achievement-badge">Good Position</div>
-                <div class="achievement-header">
-                  <div class="achievement-icon">
-                    <i class="fas fa-medal"></i>
-                  </div>
-                  <div class="achievement-info">
-                    <h3>Intra AUST Programming Contest (CSE Carnival 6.0)</h3>
-                    <p>Achieved Good position in the university's premier coding competition</p>
-                    <span class="achievement-date">July 2026</span>
-                  </div>
-                </div>
-              </div>
-              
-              <div class="achievement-card medal silver">
-                <div class="achievement-badge">Under 50</div>
-                <div class="achievement-header">
-                  <div class="achievement-icon">
-                    <i class="fas fa-medal"></i>
-                  </div>
-                  <div class="achievement-info">
-                    <h3>UAP Inter University Programming Contest 1.0 (Junior)</h3>
-                    <p>Secured second place in the junior division of the inter-university competition</p>
-                    <span class="achievement-date">January 2024</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="achievement-card medal silver">
-                <div class="achievement-badge">Well Ranked</div>
-                <div class="achievement-header">
-                  <div class="achievement-icon">
-                    <i class="fas fa-medal"></i>
-                  </div>
-                  <div class="achievement-info">
-                    <h3>Intra AUST Programming Contest (CSE Carnival 5.0)</h3>
-                    <p>Achieved well position in the university competition</p>
-                    <span class="achievement-date">January 2026</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          
-          <!-- Software Exhibitions Tab -->
-          <div class="tab-pane" id="exhibitions">
-            <div class="achievements-container">
-              <div class="achievement-card medal silver">
-                <div class="achievement-badge">Well Ranked</div>
-                <div class="achievement-header">
-                  <div class="achievement-icon">
-                    <i class="fas fa-medal"></i>
-                  </div>
-                  <div class="achievement-info">
-                    <h3>Research Odyssey: Inter-University Research Exhibitions</h3>
-                    <p>Achieved Well position in Software Exhibition segment</p>
-                    <span class="achievement-date">March 2026</span>
-                  </div>
-                </div>
-              </div>
-              
-              <div class="achievement-card medal gold">
-                <div class="achievement-badge">Well Ranked</div>
-                <div class="achievement-header">
-                  <div class="achievement-icon">
-                    <i class="fas fa-medal"></i>
-                  </div>
-                  <div class="achievement-info">
-                    <h3>Software Exhibition (AUST CSE Carnival 6.0)</h3>
-                    <p>Achieved Good position in the software exhibition</p>
-                    <span class="achievement-date">February 2026</span>
-                  </div>
-                </div>
-              </div>
-              
-              <div class="achievement-card medal bronze">
-                <div class="achievement-badge">Well Ranked</div>
-                <div class="achievement-header">
-                  <div class="achievement-icon">
-                    <i class="fas fa-medal"></i>
-                  </div>
-                  <div class="achievement-info">
-                    <h3>Software Exhibition (AUST CSE Carnival 5.0)</h3>
-                    <p>Achieved Good position in the software exhibition</p>
-                    <span class="achievement-date">Decmber 2025</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          
-          <!-- Code Refactoring Tab -->
-          <div class="tab-pane" id="refactoring">
-            <div class="achievements-container">
-              <div class="achievement-card medal bronze">
-                <div class="achievement-badge">Standart Position</div>
-                <div class="achievement-header">
-                  <div class="achievement-icon">
-                    <i class="fas fa-medal"></i>
-                  </div>
-                  <div class="achievement-info">
-                    <h3>Code Refactoring (AUST CSE Carnival 5.0)</h3>
-                    <p>Achieved Well position in code refactoring competition</p>
-                    <span class="achievement-date">February 2025</span>
-                  </div>
-                </div>
-              </div>
-              
-              <div class="achievement-card medal gold">
-                <div class="achievement-badge">Good Position</div>
-                <div class="achievement-header">
-                  <div class="achievement-icon">
-                    <i class="fas fa-medal"></i>
-                  </div>
-                  <div class="achievement-info">
-                    <h3>Code Refactoring (AUST CSE Carnival 4.0)</h3>
-                    <p>Achieved Good position in code refactoring competition</p>
-                    <span class="achievement-date">July 2026</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          
-          <!-- Academic Excellence Tab -->
-          <div class="tab-pane" id="academic">
-            <div class="achievements-container">
-              <div class="achievement-card">
-                <div class="achievement-badge">Top 5%</div>
-                <div class="achievement-header">
-                  <div class="achievement-icon">
-                    <i class="fas fa-award"></i>
-                  </div>
-                  <div class="achievement-info">
-                    <h3>AUST Academic Scholarship</h3>
-                    <p>Awarded for being among the top 5% students based on academic performance of Fall 2024</p>
-                    <span class="achievement-date">December 2025</span>
-                  </div>
-                </div>
-              </div>
-              <div class="achievement-card">
-                <div class="achievement-badge">CGPA</div>
-                <div class="achievement-header">
-                  <div class="achievement-icon">
-                    <i class="fas fa-graduation-cap"></i>
-                  </div>
-                  <div class="achievement-info">
-                    <h3>Consistent Academic Performance</h3>
-                    <p>Maintained excellent CGPA throughout academic journey</p>
-                    <span class="achievement-date">CGPA: First Class</span>
-                  </div>
-                </div>
-              </div>
+        <div class="row" id="achievements">
+          <small>Problem solving</small>
+          <div>
+            <h3>Programming practice</h3>
+            <p>I’ve participated in programming contests, hackathons and software exhibitions.</p>
+            <div class="links">
+              <a href="https://codeforces.com/profile/rafiulsiddique79">Codeforces ↗</a
+              ><a href="https://leetcode.com/u/rafiul79/">LeetCode ↗</a
+              ><a href="https://www.codechef.com/users/rafiul79">CodeChef ↗</a>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Education Section -->
-  <section class="section education" id="education">
-    <div class="container">
-      <div class="section-title">
-        <h2>My <span>Education</span></h2>
-      </div>
-      <div class="education-timeline">
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-date">Jan 2021 - Present</div>
-            <h3>Ahsanullah University of Science and Technology (AUST)</h3>
-            <p>Bachelor of Science in Software Engineering</p>
-
-            <p>CGPA: First Class</p>
-          </div>
-        </div>
-        
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-date">2018 - 2020</div>
-            <h3>Ghatail Cantonment Public School & College</h3>
-            <p>HSC - Science</p>
-            <p>GPA: 5.0/5.0</p>
-          </div>
-        </div>
-        
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="timeline-content">
-            <div class="timeline-date">2016 - 2018</div>
-            <h3>Ghatail Cantonment Public School & College</h3>
-            <p>SSC - Science</p>
-            <p>GPA: 5.0/5.0</p>
-          </div>
+      </section>
+    </main>
+    <footer id="connect">
+      <div class="wrap">
+        <div class="eyebrow">04 / Contact</div>
+        <h2>Let’s talk<span>.</span></h2>
+        <a class="email" href="mailto:rafiulsiddique301@gmail.com">rafiulsiddique301@gmail.com ↗</a
+        ><button id="copy" hidden>Copy email</button>
+        <div class="links">
+          <a href="https://github.com/RafiulRifat">GitHub ↗</a
+          ><a href="https://www.linkedin.com/in/rafiul-siddique-1202803b3/">LinkedIn ↗</a
+          ><a href="#home">Back to top ↑</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- Stats Section -->
-  <!-- <section class="section stats">
-    <div class="container">
-      <div class="section-title">
-        <h2>My <span>Stats</span></h2>
-      </div>
-      <div class="stats-container">
-        <div class="stats-card">
-          <i class="fas fa-code"></i>
-          <h3>5+</h3>
-          <p>Projects Completed</p>
-        </div>
-        
-        <div class="stats-card">
-          <i class="fas fa-trophy"></i>
-          <h3>8+</h3>
-          <p>Awards Won</p>
-        </div>
-        
-        <div class="stats-card">
-          <i class="fas fa-laptop-code"></i>
-          <h3>500+</h3>
-          <p>Coding Problems Solved</p>
-        </div>
-        
-        <div class="stats-card">
-          <i class="fas fa-user-friends"></i>
-          <h3>10+</h3>
-          <p>Team Projects</p>
-        </div>
-      </div>
-    </div>
-  </section> -->
-
-  <!-- Connect Section -->
-  <section class="section" id="connect">
-    <div class="container">
-      <div class="section-title">
-        <h2>Get In <span>Touch</span></h2>
-      </div>
-      <div class="connect-container">        
-        <div class="social-links">
-          <a href="https://github.com/RafiulRifat" class="social-link" target="_blank" aria-label="GitHub">
-            <i class="fab fa-github"></i>
-          </a>
-          <a href="https://www.linkedin.com/in/md-rafiul-siddique779" class="social-link" target="_blank" aria-label="LinkedIn">
-            <i class="fab fa-linkedin-in"></i>
-          </a>
-          <a href="https://www.facebook.com/md.rafiul.siddique" class="social-link" target="_blank" aria-label="Facebook">
-            <i class="fab fa-facebook-f"></i>
-          </a>
-          <a href="mailto:rafiulsiddique301@gmail.com" class="social-link" aria-label="Email">
-            <i class="fas fa-envelope"></i>
-          </a>
-          <a href="https://discord.com/users/RafiulRifat" class="social-link" target="_blank" aria-label="Discord">
-            <i class="fab fa-discord"></i>
-          </a>
-        </div>
-        
-        <h3>Coding Profiles</h3>
-        <div class="coding-profiles">
-          <div class="profile-card">
-            <i class="fas fa-code"></i>
-            <h3>Atocder</h3>
-            <p>Check out my solutions and rankings</p>
-            <a href="https://atcoder.jp/users/Rafiul79" target="_blank">View Profile</a>
-          </div>
-          
-          <div class="profile-card">
-            <i class="fas fa-code"></i>
-            <h3>CodeForces</h3>
-            <p>Participated in numerous contests</p>
-            <a href="https://codeforces.com/profile/RafiulRifat" target="_blank">View Profile</a>
-          </div>
-          
-          <div class="profile-card">
-            <i class="fas fa-laptop-code"></i>
-            <h3>LeetCode</h3>
-            <p>Solved problems focusing on algorithms</p>
-            <a href="https://www.leetcode.com/RafiulRifat" target="_blank">View Profile</a>
-          </div>
-          
-          <div class="profile-card">
-            <i class="fas fa-laptop-code"></i>
-            <h3>CodeChef</h3>
-            <p>Participated in regular coding contests</p>
-            <a href="https://www.codechef.com/users/RafiulRifat" target="_blank">View Profile</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  
-  <!-- Footer -->
-  <footer>
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-info">
-          <h3>Md. Rafiul Siddique</h3>
-          <p>Computer Science Undergraduate</p>
-          <p>Tejgaon, Dhaka, Bangladesh</p>
-        </div>
-        <div class="footer-links">
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#achievements">Achievements</a>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; <span class="copyright-year">2025</span> Md. Rafiul Siddique. All Rights Reserved.</p>
-        <p>Designed with <i class="fas fa-heart"></i> by Rafiul</p>
-      </div>
-    </div>
-  </footer>
-  
-  <!-- JavaScript -->
-  <script src="resources/script.js"></script>
-  <script src="resources/motionCanvas.js"></script>
-  <!-- Scroll to Top Button will be added by JavaScript -->
-</body>
+    </footer>
+  </body>
 </html>
